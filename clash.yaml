@@ -9,11 +9,7 @@ hosts:
   .google.cn: 142.250.196.131
 proxies:
   - {name: "[VMess] @DeltaKroneckerGithub_3021_IPV4", server: 172.64.145.93, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
-  - {name: "[SS] 新西兰 V2CROSS.COM", server: 202.50.253.137, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
   - {name: "[SS] 🇩🇪 _DE_德国_IPV4", server: 47.254.143.169, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true}
-  - {name: "[SS] 🇬🇧 英国 V2CROSS.COM", server: 185.122.130.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: "[VMess] 🇬🇧 英国 V2CROSS.COM", server: 185.122.130.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true}
-  - {name: "[VMess] 🇮🇷 伊朗 V2CROSS.COM", server: 151.242.31.141, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true}
   - {name: "[SS] 🇮🇹 _IT_意大利_IPV4", server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
   - {name: "[SS] 🇮🇹 _IT_意大利_IPV4 (2)", server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
   - {name: "[SS] 🇮🇹 _IT_意大利_IPV4 (3)", server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
@@ -26,8 +22,6 @@ proxies:
   - {name: "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4", server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
   - {name: "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4", server: www.shopify.com, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
   - {name: "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4", server: 188.114.99.137, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
-  - {name: "[VMess] 🇺🇸 美国 V2CROSS.COM", server: 173.232.182.114, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true}
-  - {name: "[VMess] 🇺🇸 美国 加州", server: 64.204.147.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true}
 proxy-groups:
   - name: 🚀 全球互联
     type: select
@@ -42,11 +36,7 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[VMess] @DeltaKroneckerGithub_3021_IPV4"
-      - "[SS] 新西兰 V2CROSS.COM"
       - "[SS] 🇩🇪 _DE_德国_IPV4"
-      - "[SS] 🇬🇧 英国 V2CROSS.COM"
-      - "[VMess] 🇬🇧 英国 V2CROSS.COM"
-      - "[VMess] 🇮🇷 伊朗 V2CROSS.COM"
       - "[SS] 🇮🇹 _IT_意大利_IPV4"
       - "[SS] 🇮🇹 _IT_意大利_IPV4 (2)"
       - "[SS] 🇮🇹 _IT_意大利_IPV4 (3)"
@@ -59,8 +49,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[VMess] 🇺🇸 美国 V2CROSS.COM"
-      - "[VMess] 🇺🇸 美国 加州"
   - name: 🎥 Netflix
     type: select
     proxies:
@@ -70,11 +58,7 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[VMess] @DeltaKroneckerGithub_3021_IPV4"
-      - "[SS] 新西兰 V2CROSS.COM"
       - "[SS] 🇩🇪 _DE_德国_IPV4"
-      - "[SS] 🇬🇧 英国 V2CROSS.COM"
-      - "[VMess] 🇬🇧 英国 V2CROSS.COM"
-      - "[VMess] 🇮🇷 伊朗 V2CROSS.COM"
       - "[SS] 🇮🇹 _IT_意大利_IPV4"
       - "[SS] 🇮🇹 _IT_意大利_IPV4 (2)"
       - "[SS] 🇮🇹 _IT_意大利_IPV4 (3)"
@@ -87,8 +71,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[VMess] 🇺🇸 美国 V2CROSS.COM"
-      - "[VMess] 🇺🇸 美国 加州"
   - name: 📹 Youtube
     type: select
     proxies:
@@ -98,11 +80,7 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[VMess] @DeltaKroneckerGithub_3021_IPV4"
-      - "[SS] 新西兰 V2CROSS.COM"
       - "[SS] 🇩🇪 _DE_德国_IPV4"
-      - "[SS] 🇬🇧 英国 V2CROSS.COM"
-      - "[VMess] 🇬🇧 英国 V2CROSS.COM"
-      - "[VMess] 🇮🇷 伊朗 V2CROSS.COM"
       - "[SS] 🇮🇹 _IT_意大利_IPV4"
       - "[SS] 🇮🇹 _IT_意大利_IPV4 (2)"
       - "[SS] 🇮🇹 _IT_意大利_IPV4 (3)"
@@ -115,8 +93,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[VMess] 🇺🇸 美国 V2CROSS.COM"
-      - "[VMess] 🇺🇸 美国 加州"
   - name: ▶️ Disney+
     type: select
     proxies:
@@ -126,11 +102,7 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[VMess] @DeltaKroneckerGithub_3021_IPV4"
-      - "[SS] 新西兰 V2CROSS.COM"
       - "[SS] 🇩🇪 _DE_德国_IPV4"
-      - "[SS] 🇬🇧 英国 V2CROSS.COM"
-      - "[VMess] 🇬🇧 英国 V2CROSS.COM"
-      - "[VMess] 🇮🇷 伊朗 V2CROSS.COM"
       - "[SS] 🇮🇹 _IT_意大利_IPV4"
       - "[SS] 🇮🇹 _IT_意大利_IPV4 (2)"
       - "[SS] 🇮🇹 _IT_意大利_IPV4 (3)"
@@ -143,8 +115,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[VMess] 🇺🇸 美国 V2CROSS.COM"
-      - "[VMess] 🇺🇸 美国 加州"
   - name: 🌍 国外媒体
     type: select
     proxies:
@@ -155,11 +125,7 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[VMess] @DeltaKroneckerGithub_3021_IPV4"
-      - "[SS] 新西兰 V2CROSS.COM"
       - "[SS] 🇩🇪 _DE_德国_IPV4"
-      - "[SS] 🇬🇧 英国 V2CROSS.COM"
-      - "[VMess] 🇬🇧 英国 V2CROSS.COM"
-      - "[VMess] 🇮🇷 伊朗 V2CROSS.COM"
       - "[SS] 🇮🇹 _IT_意大利_IPV4"
       - "[SS] 🇮🇹 _IT_意大利_IPV4 (2)"
       - "[SS] 🇮🇹 _IT_意大利_IPV4 (3)"
@@ -172,8 +138,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[VMess] 🇺🇸 美国 V2CROSS.COM"
-      - "[VMess] 🇺🇸 美国 加州"
   - name: 📲 Telegram
     type: select
     proxies:
@@ -197,11 +161,7 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[VMess] @DeltaKroneckerGithub_3021_IPV4"
-      - "[SS] 新西兰 V2CROSS.COM"
       - "[SS] 🇩🇪 _DE_德国_IPV4"
-      - "[SS] 🇬🇧 英国 V2CROSS.COM"
-      - "[VMess] 🇬🇧 英国 V2CROSS.COM"
-      - "[VMess] 🇮🇷 伊朗 V2CROSS.COM"
       - "[SS] 🇮🇹 _IT_意大利_IPV4"
       - "[SS] 🇮🇹 _IT_意大利_IPV4 (2)"
       - "[SS] 🇮🇹 _IT_意大利_IPV4 (3)"
@@ -214,8 +174,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[VMess] 🇺🇸 美国 V2CROSS.COM"
-      - "[VMess] 🇺🇸 美国 加州"
   - name: 🇭🇰 香港
     type: select
     proxies:
@@ -231,8 +189,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[VMess] 🇺🇸 美国 V2CROSS.COM"
-      - "[VMess] 🇺🇸 美国 加州"
   - name: 🇹🇼 台湾
     type: select
     proxies:
