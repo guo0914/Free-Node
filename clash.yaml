@@ -22,7 +22,7 @@ proxies:
   - {name: "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4", server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
   - {name: "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4", server: www.shopify.com, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
   - {name: "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4", server: 188.114.99.137, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
-  - {name: "[Trojan] 🇺🇸 美国 Xerox", server: sclass-c2.catcat321.com, port: 20003, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: hk.catxstar.com, skip-cert-verify: false, udp: true}
+  - {name: "[VMess] 🇺🇸 美国", server: 40.27.216.51, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true}
 proxy-groups:
   - name: 🚀 全球互联
     type: select
@@ -50,7 +50,7 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[Trojan] 🇺🇸 美国 Xerox"
+      - "[VMess] 🇺🇸 美国"
   - name: 🎥 Netflix
     type: select
     proxies:
@@ -73,7 +73,7 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[Trojan] 🇺🇸 美国 Xerox"
+      - "[VMess] 🇺🇸 美国"
   - name: 📹 Youtube
     type: select
     proxies:
@@ -96,7 +96,7 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[Trojan] 🇺🇸 美国 Xerox"
+      - "[VMess] 🇺🇸 美国"
   - name: ▶️ Disney+
     type: select
     proxies:
@@ -119,7 +119,7 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[Trojan] 🇺🇸 美国 Xerox"
+      - "[VMess] 🇺🇸 美国"
   - name: 🌍 国外媒体
     type: select
     proxies:
@@ -143,7 +143,7 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[Trojan] 🇺🇸 美国 Xerox"
+      - "[VMess] 🇺🇸 美国"
   - name: 📲 Telegram
     type: select
     proxies:
@@ -180,7 +180,7 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[Trojan] 🇺🇸 美国 Xerox"
+      - "[VMess] 🇺🇸 美国"
   - name: 🇭🇰 香港
     type: select
     proxies:
@@ -196,7 +196,7 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[Trojan] 🇺🇸 美国 Xerox"
+      - "[VMess] 🇺🇸 美国"
   - name: 🇹🇼 台湾
     type: select
     proxies:
