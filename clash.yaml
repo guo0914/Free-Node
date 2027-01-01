@@ -22,8 +22,7 @@ proxies:
   - {name: "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4", server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
   - {name: "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4", server: www.shopify.com, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
   - {name: "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4", server: 188.114.99.137, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
-  - {name: "[SS] 🇺🇸 美国 加州", server: 64.204.147.189, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: "[SS] 🇺🇸 美国 华盛顿Cogent通信公司", server: 38.91.101.118, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: "[SS] 🇺🇸 美国 华盛顿Cogent通信公司", server: 38.68.134.65, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
 proxy-groups:
   - name: 🚀 全球互联
     type: select
@@ -51,7 +50,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[SS] 🇺🇸 美国 加州"
       - "[SS] 🇺🇸 美国 华盛顿Cogent通信公司"
   - name: 🎥 Netflix
     type: select
@@ -75,7 +73,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[SS] 🇺🇸 美国 加州"
       - "[SS] 🇺🇸 美国 华盛顿Cogent通信公司"
   - name: 📹 Youtube
     type: select
@@ -99,7 +96,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[SS] 🇺🇸 美国 加州"
       - "[SS] 🇺🇸 美国 华盛顿Cogent通信公司"
   - name: ▶️ Disney+
     type: select
@@ -123,7 +119,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[SS] 🇺🇸 美国 加州"
       - "[SS] 🇺🇸 美国 华盛顿Cogent通信公司"
   - name: 🌍 国外媒体
     type: select
@@ -148,7 +143,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[SS] 🇺🇸 美国 加州"
       - "[SS] 🇺🇸 美国 华盛顿Cogent通信公司"
   - name: 📲 Telegram
     type: select
@@ -186,7 +180,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[SS] 🇺🇸 美国 加州"
       - "[SS] 🇺🇸 美国 华盛顿Cogent通信公司"
   - name: 🇭🇰 香港
     type: select
@@ -203,7 +196,6 @@ proxy-groups:
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
       - "[VMess] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4"
-      - "[SS] 🇺🇸 美国 加州"
       - "[SS] 🇺🇸 美国 华盛顿Cogent通信公司"
   - name: 🇹🇼 台湾
     type: select
